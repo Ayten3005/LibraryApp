@@ -1,0 +1,13 @@
+﻿using System.Collections.Generic;
+
+namespace LibraryApp.DataAccess
+{
+    public interface IBaseRepository<T> where T : class, new()
+    {
+        List<T> GetAll();
+        T GetById(int id);
+        void Add(T entity);
+        void Update(T entity);
+        void Delete(int id);
+    }
+}
